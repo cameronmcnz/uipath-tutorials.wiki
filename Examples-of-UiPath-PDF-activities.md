@@ -1,0 +1,5 @@
+Many RPA activities center around processing invoices or order forms. As such, the ability to perform a variety of UiPath PDF activities on files is extremely important. Here we look at a variety of UiPath PDF functions that are possible. The first? Looping through all pdf files in a directory and using the Start Process activity to open each PDF. Other UiPath PDF activities we perform in this example are sending a maximize UiPath PDF hotkey and also closing the UiPath PDF file.
+
+[![All PDF UiPath](http://img.youtube.com/vi/AGeKwA4JxRY/0.jpg)](http://www.youtube.com/watch?v=AGeKwA4JxRY "How to open and get all PDF files in a directory with UiPath")
+
+
