@@ -14,3 +14,9 @@ And for data extraction, here's an example of how to extract data fields from a 
 
 [![PDF Data Extraction](http://img.youtube.com/vi/Zl3HMpdcsXA/0.jpg)](http://www.youtube.com/watch?v=Zl3HMpdcsXA "Introduction to UiPath PDF Data Extraction")
 
+UiPath Anchor Based PDF Data Extraction
+---------------------------------------
+
+Here's a look at pulling specific fields out of a PDF with the UiPath Anchor Based activity:
+
+[![UiPath Anchor Based PDF](http://img.youtube.com/vi/rjtHXD2nI8Q/0.jpg)](http://www.youtube.com/watch?v=rjtHXD2nI8Q "UiPath Anchor based PDF data extraction")
