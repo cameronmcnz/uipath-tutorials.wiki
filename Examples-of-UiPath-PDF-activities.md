@@ -12,3 +12,5 @@ UiPath Structured Data Extraction in PDFs
 
 And for data extraction, here's an example of how to extract data fields from a single PDF file:
 
+[![PDF Data Extraction](http://img.youtube.com/vi/Zl3HMpdcsXA/0.jpg)](http://www.youtube.com/watch?v=Zl3HMpdcsXA "Introduction to UiPath PDF Data Extraction")
+
