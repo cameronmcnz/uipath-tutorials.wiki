@@ -4,8 +4,8 @@ This particular UiPath directory example does not use the Select Folder activity
 
 [![all files directory UiPath](http://img.youtube.com/vi/9LHSes2-RwA/0.jpg)](http://www.youtube.com/watch?v=9LHSes2-RwA "Get all files in a directory with UiPath Studio")
 
-Select Folder Exampl
---------------------
+Select Folder Example
+---------------------
 
 Here's the same basic functionality in which we get all files in a directory with UiPath Select Folder activity.
 
