@@ -12,3 +12,5 @@ Here's the same basic functionality in which we get all files in a directory wit
 [![UiPath Select Folder](http://img.youtube.com/vi/2IA8mvgIZMI/0.jpg)](http://www.youtube.com/watch?v=2IA8mvgIZMI "How to use UiPath Select Folder Activity")
 
 There are simple UiPath file and folder examples that will help you quickly become a UiPath Studio expert.
+
+Here's an example of how to extract text from multiple PDF files at the same time.
