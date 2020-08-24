@@ -7,13 +7,13 @@ How to learn UiPath quickly
 
 If you're interested in learning UiPath, here are 10 steps to follow:
 
-1. Install UiPath Studio
-2. Create a simple UiPath HelloWorld application
-3. Learn to take user input and store data in variables
+1. Download and [install UiPath Studio](https://youtu.be/mG6bILKpKbk) trial edition
+2. Create a simple [UiPath HelloWorld](https://youtu.be/dvs25P_X5CQ) application to learn the basics of [Sequence Projects](https://youtu.be/iGU3Lzzv8wg)
+3. Learn to take user input and store data in [UiPath variables](https://youtu.be/KCCBJ711Z5Q)
 4. Get familiar with UiPath programming activities such as for-each, if then else and do while loops
-5. Learn to extract data from CSV and Excel files
-6. Learn how to extract data from PDF files with UiPath
-7. Learn how to screen scrape PDF, Word and other structured data
+5. Learn to [extract CSV data](https://youtu.be/8bIKtEgSKUs) and [Excel data in UiPath](https://youtu.be/6CCfT8HiwYI)
+6. Learn how to [extract PDF data](https://youtu.be/Zl3HMpdcsXA) from PDF files with UiPath
+7. Learn how to [screen scrape PDF files](https://youtu.be/OLTW85hCF10), Word and other [structured data](https://youtu.be/Zl3HMpdcsXA) formats
 8. Become proficient at extracting structured data from web pages
 9. Get familiar with adding to UiPath queues and reading from those queues
 10. Create robots with the UiPath Robotic Enterprise Framework (UiPath RE Framework)
