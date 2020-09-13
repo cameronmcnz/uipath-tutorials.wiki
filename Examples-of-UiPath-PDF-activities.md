@@ -2,6 +2,7 @@ Many RPA activities center around processing invoices or order forms. As such, t
 
 [![All PDF UiPath](http://img.youtube.com/vi/AGeKwA4JxRY/0.jpg)](http://www.youtube.com/watch?v=AGeKwA4JxRY "How to open and get all PDF files in a directory with UiPath")
 
+[How to get all PDF files in a directory with UiPath](http://www.youtube.com/watch?v=AGeKwA4JxRY)
 
 By the way, if you are doing UiPath structured PDF data extraction, you should make the read mode of Adobe 'Infer.' Here's how to do it:
 
